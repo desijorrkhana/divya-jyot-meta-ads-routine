@@ -473,6 +473,9 @@ the list. Commit message must say what was learned in one line.
   real, note that SVD confirmation timestamps can trail the actual visit date by about a day — don't
   present a streak ending on "yesterday" as definitively real without saying that the most recent 1-2
   days could still fill in on the next run, the same caveat already applied to leads/spend above.
+  (2026-12-04: the lag can be far longer than a day. Babita Sharma's "FB call" visit dated 28/11 was
+  entered and Meta-sent on 4/12, six days later, after six reports had said "no visit since 19 Nov".
+  Word any visit drought as "none logged", and treat the last week's visit count as a lower bound.)
   **MERGED 2026-09-19 (was a standalone 08-12/08-15 entry, same lag family): a same-day mismatch
   between `meta.today_ads`' per-ad lead count and the count of same-day rows in
   `sheet.meta_leads_timed` is a timing/attribution lag between two independently-updating
