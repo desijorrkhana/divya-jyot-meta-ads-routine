@@ -1,91 +1,101 @@
-DIVYA JYOT DAILY SNAPSHOT - 3 Dec 2026 (Thu), midnight to ~7PM IST (partial day)
+DIVYA JYOT DAILY SNAPSHOT - 4 Dec 2026 (Fri), midnight to ~7PM IST (partial day)
 
 HEADLINE
-The sheet is alive again, but two days late. After 44 hours with no saved change (Tue 5:13PM to Thu 1:10PM), the team typed all five waiting leads this morning and dialled four of them between 3:25PM and 7PM. Result: 3 dead, 1 callback, 1 not dialled. Parashuram Gupta ("within 3 months") waited 30 to 33 hours for his first call. Still no site visit: 14 days, Rs 9,654, 44 leads since Laxman on 19 Nov.
+The redial batch finally happened. 59 dated follow-up notes today, the first since 20 Nov (14 days). 11 real conversations came out of it, including one promised visit: Nandkumar Vatare, 1BHK, budget 1 cr, "coming Sunday" (6 Dec). Overnight leads were also dialled before noon for the first time this week. Still no CRM-verified site visit since 19 Nov (15 days), but one direct-caller visit from 28 Nov was logged today, six days late.
 
-FOLLOW-UP FROM LAST REPORT (2 Dec)
-- "What happened on Wednesday?": still unanswered. The sheet shows no edit of any kind on 2 Dec. Work resumed Thursday; rows were typed by 1:10PM, call notes came after 3:25PM.
-- The three untyped leads: all now have rows and a first note. Parashuram Gupta "Very low budget (25 to 30 lakh)". Abhijeet Kanase "Not looking". Vaibhav Trivedi "Busy in office, call you tomorrow" (callback owed Fri 4 Dec).
-- Owed callbacks (Darshan Shanbhag, Nityanand, Amrita Sane, Jigna Shah Vira): none made. All four notes are word for word unchanged. Nityanand's callback is now 3 days late, Darshan's 2.
-- Redial batch: not done. Dated follow-up notes: 19 Nov 76, 20 Nov 10, 21 Nov to 3 Dec 0 (thirteen days). Today's work was first dials only.
-- "Overnight leads dialled by 11AM": not adopted. Today's 5:09AM and 10:40AM leads were typed by 1:10PM and the 10:40AM one was dialled after 3:25PM.
-- Yesterday restated on full-day data: Rs 643, 1 lead (Rs 465 and 1 at 7PM). No late lead.
-- 1BHK click rate: 2.47% full day yesterday, 3.23% today at 7PM. Three-day dip has eased; see below.
-- Rikin Gandhi 9867932469: still no row. Day 21.
+FOLLOW-UP FROM LAST REPORT (3 Dec)
+- Vaibhav Trivedi callback (owed today): dialled, "Ringing". Not reached. Try again Saturday.
+- The four owed callbacks: all dialled today, none reached. Darshan Shanbhag "Busy", Nityanand "Busy", Amrita Sane "Busy", Jigna Shah Vira "Busy".
+- Redial batch: DONE. 55 notes on the Facebook tab and 4 on the SVD tab, all dated 4/12/26. Previous dated notes: 19 Nov 76, 20 Nov 10, then nothing.
+- "Overnight leads dialled by 11AM": close. Mannu Dada (9:52PM Thu) and Manmeet Singh (1:10AM Fri) both had a row and a call note by 11:56AM. Credit to the team.
+- Studio click rate, the Friday check I promised: 3 Dec full day closed at 2.09%, today is 1.70% at 7PM. Four days down in a row. See the agency section; I am now recommending a new Studio cut.
+- Yesterday restated on full-day data: Rs 735, 3 leads (Rs 523 and 2 at 7PM). The late one was Mannu Dada at 9:52PM.
+- VXR44 (Canadian number): note cell now filled with dashes. No contact. Close it.
+- Rikin Gandhi 9867932469: still no row. Day 22.
 - Dashboard fix for the "Fcaebook" spelling: still not on main.
-- Still waiting on you, Keval: the 1BHK price band, and Mahendra Shah's 2+2 question.
+- Still waiting on you, Keval: the 1BHK price band, Mahendra Shah's 2+2 question, and why nobody touched the sheet on 2 Dec.
 
 THE FUNNEL (today, midnight-7PM IST; will keep moving)
-Spend: Rs 523
-Impressions: 2,295
-Reach: about 1,848 (sum of campaigns, overlap possible)
-Clicks: 56, link clicks 33
-Leads: 2 (Meta and the CRM sheet agree)
-  Studio 0
-  2BHK 1 (VXR44, 5:09AM, Instagram, Legacy hook, just exploring)
-  1BHK 1 (Gitesh Govekar, 10:40AM, Instagram, within 3 months, below 1 cr)
-Contacted: 1 of 2. Gitesh dialled and closed ("Not interested in Mulund (W) due to budget"). VXR44 has a row but no note.
-Site visits today: 0 logged.
-Ad account active (status 1). All three campaigns delivering. Spend at 7PM is in line with the last two days.
+Spend: Rs 469
+Impressions: 1,739
+Reach: about 1,469 (sum of campaigns, overlap possible)
+Clicks: 43, link clicks 27
+Leads: 3 (Meta and the CRM sheet agree)
+  Studio 1 (Manmeet Singh Chhabra, 1:10AM, Instagram, just exploring)
+  1BHK 1 (Gopal Perumal, 10:15AM, Facebook, within 3 months, below 1 cr)
+  2BHK 1 (dishapeer, 6:38PM, Instagram, 36 Seconds ad, within 3 months, below 1.55 cr)
+Contacted: 2 of 3. Manmeet spoken to, Gopal dialled ("Busy, Ringing"). dishapeer arrived 20 minutes before this report and has no row yet.
+Site visits today: 0. One older visit was entered today (Babita Sharma, visited 28 Nov, marked FB call).
+Ad account active (status 1). All three campaigns delivering. Spend at 7PM is a little under yesterday's Rs 523 at the same hour.
 
-AD PERFORMANCE (agency hat), today vs yesterday (full day) vs 7 days (26 Nov-2 Dec)
-Studio: today Rs 182, 0 leads, CTR 2.03%, CPC Rs 9.6, CPM Rs 195, freq 1.20. Yesterday Rs 230, 1 lead, CTR 2.90%. 7 days: Rs 1,723 for 12 leads = Rs 144, CTR 3.26%, freq 1.64. Today is the weakest Studio click rate of the week and the third day sliding (3.96, 2.90, 2.03). Part-day readings have filled in by midnight before (2BHK on 1 Dec), so I am not calling fatigue yet. If the full day stays near 2% and Friday repeats it, Studio needs a fresh cut. Frequency is low, so this is not audience burn.
-2BHK: today Rs 180, 1 lead, CTR 2.30%, CPC Rs 10.6, CPM Rs 243, freq 1.34. Yesterday Rs 188, 0 leads, CTR 2.60%. 7 days: Rs 1,570 for 5 leads = Rs 314, CTR 2.53%, freq 2.21. Per ad today: 36 Seconds 2.98% (Rs 91), connectivity hook 1.63% (Rs 57), Legacy hook 1.90% (Rs 31, 1 lead). Flat on its own week. Most expensive campaign per lead, and today's one lead is not usable (see quality).
-1BHK: today Rs 161, 1 lead, CTR 3.23%, CPC Rs 8.0, CPM Rs 260, freq 1.20. Yesterday Rs 225, 0 leads, CTR 2.47%. 7 days: Rs 1,526 for 7 leads = Rs 218, CTR 3.11%, freq 1.97. Back at its weekly average after three days under 2.5%. Still one ad (Hindi) carrying everything at a 30-day frequency of 3.24 on a reach of 7,449. A second creative stays the right move, but it is no longer the day's alarm.
-Per ad, 30 days: 1BHK Hindi Rs 186 per lead (37 leads), Studio Rs 197 (39), 2BHK 36 Seconds Rs 232 (21), Legacy hook Rs 322 (3), connectivity hook Rs 367 (3).
-Whole account 7 days: Rs 4,819 for 24 leads = Rs 201.
+AD PERFORMANCE (agency hat), today vs yesterday (full day) vs 7 days (27 Nov-3 Dec)
+Studio: today Rs 162, 1 lead, CTR 1.70%, CPC Rs 12.5, CPM Rs 212, freq 1.16. Yesterday Rs 265, 1 lead, CTR 2.09%. 7 days: Rs 1,750 for 12 leads = Rs 146, CTR 3.05%, freq 1.61.
+Full-day click rate by day: 1 Dec 3.95%, 2 Dec 2.90%, 3 Dec 2.09%, today 1.70% so far. Yesterday's reading held at midnight, so this is not a part-day artefact any more. Frequency is low (1.2 daily, 2.2 over 30 days) and CPM is flat, so the audience is not burnt out and the auction has not got dearer; fewer people are stopping on this video. It is still the cheapest campaign per lead and still delivering a lead a day, so do not pause or cut budget. Put a second Studio cut in the ad set next week and let Meta split delivery.
+2BHK: today Rs 146, 1 lead, CTR 2.81%, CPC Rs 9.7, CPM Rs 274, freq 1.22. Yesterday Rs 255, 1 lead, CTR 1.82%. 7 days: Rs 1,638 for 6 leads = Rs 273, CTR 2.39%, freq 2.14. Per ad today: 36 Seconds 4.22% (Rs 92, 1 lead), connectivity hook 1.94% (Rs 29), Legacy hook 1.42% (Rs 25). 36 Seconds is carrying the campaign; the two 29-second hooks have 3 leads each in 30 days at around Rs 300.
+1BHK: today Rs 162, 1 lead, CTR 3.39%, CPC Rs 10.8, CPM Rs 365, freq 1.18. Yesterday Rs 215, 1 lead, CTR 3.41%. 7 days: Rs 1,550 for 6 leads = Rs 258, CTR 3.08%, freq 1.94. Steady for two days. Still one ad (Hindi) at a 30-day frequency of 3.24 on a reach of 7,530. Today's CPM of Rs 365 is high against its own Rs 287 week; one part-day, watch it.
+Per ad, 30 days: 1BHK Hindi Rs 190 per lead (36 leads), Studio Rs 204 (37), 2BHK 36 Seconds Rs 234 (21), Legacy hook Rs 295 (3), connectivity hook Rs 332 (3).
+Whole account 7 days: Rs 4,938 for 24 leads = Rs 206.
 
 SPEED-TO-LEAD (sales hat)
-Precision: Drive revision history, 5 revisions in the 2-day window, 0 failed. Saved revisions at Tue 1 Dec 5:13PM, then Thu 3 Dec 1:10PM, 3:25PM and 7:00PM. Nothing in between. Lags below are ranges between those save points.
+Precision: Drive revision history, 8 revisions in the 2-day window, 0 failed. Save points used below: Thu 7:00PM, Fri 11:56AM, 3:27PM, 5:15PM. Lags are ranges between save points.
 Name - Arrived in Meta - Row typed - First call note - Lag to first call
-Gitesh Govekar (1BHK, within 3m) - Thu 10:40AM - by Thu 1:10PM - Thu 3:25PM to 7:00PM - 4h 45m to 8h 20m
-Parashuram Gupta (Studio, within 3m) - Wed 9:42AM - by Thu 1:10PM - Thu 3:25PM to 7:00PM - 29h 45m to 33h 20m
-Abhijeet Kanase (Studio, 3-6 months) - Tue 8:49PM - by Thu 1:10PM - Thu 3:25PM to 7:00PM - 42h 35m to 46h 10m
-Vaibhav Trivedi (2BHK, 3-6 months) - Tue 7:33PM - by Thu 1:10PM - Thu 3:25PM to 7:00PM - 43h 50m to 47h 30m
-VXR44 (2BHK, exploring) - Thu 5:09AM - by Thu 1:10PM - none - 13h 50m and counting
-Contacted same day: 1 of 2 of today's leads. Over 1 day: 3 (Parashuram, Abhijeet, Vaibhav). Over 3 days: 0.
-Fastest: Gitesh, same day, under 8h 20m. Slowest: Vaibhav Trivedi, about 44 to 47 hours.
-Credit where due: everything waiting got typed and four of five got dialled in one afternoon, and Gitesh was reached the same day. But the pattern is unchanged: rows typed late morning, dials after 3:25PM, nothing before lunch.
-The costly miss is Parashuram: a "within 3 months" lead left 30+ hours. As it turned out his budget is 25 to 30 lakh, so no sale was lost this time. That is luck, not process.
-Sheet dates are off by a day on two rows: Parashuram is entered as 1/12 (he arrived 2/12) and VXR44 as 2/12 (arrived 3/12, 5:09AM).
+Manmeet Singh Chhabra (Studio, exploring) - Fri 1:10AM - by Fri 11:56AM - by Fri 11:56AM - under 10h 46m (overnight lead, called in the morning)
+Mannu Dada (Studio, within 3m) - Thu 9:52PM - by Fri 11:56AM - by Fri 11:56AM - under 14h 04m (overnight lead, called in the morning)
+Gopal Perumal (1BHK, within 3m) - Fri 10:15AM - today - today, "Busy, Ringing" - same day, under 8h 45m. Day-level only: he is a repeat lead (first came 25 Sep) and the history tool tracks his old row.
+dishapeer (2BHK, within 3m) - Fri 6:38PM - not yet - none - 20 minutes old at report time
+VXR44 (2BHK, exploring) - Thu 5:09AM - Thu by 1:10PM - dashes entered Fri 3:27PM to 5:15PM - no contact made
+Contacted same day or next morning: 3 of 3 that were diallable. Over 1 day: 0. Over 3 days: 0.
+Fastest: Manmeet, under 10h 46m with the whole gap overnight. Slowest: Mannu Dada, under 14h, also overnight.
+Best speed day this week: both overnight leads were typed and called before noon, against 30 to 47 hours on Wednesday's leads. The first dials used to start after 3:25PM.
+Tonight's test: dishapeer is a "within 3 months" 2BHK lead who came in at 6:38PM. Call tonight, or first thing Saturday.
+Sheet dates are off by a day again: Manmeet and Gopal are entered as 3/12, both arrived on 4/12.
 
 LEAD QUALITY (sales hat)
-Today's four first notes:
-- Gitesh Govekar (1BHK ad, below 1 cr, within 3m): "Not interested in Mulund (W) due to budget". Budget mismatch. Without the 1BHK price band I cannot say how far off he was; the team should write the number he gave.
-- Parashuram Gupta (Studio ad, within 3m): budget 25 to 30 lakh against an Rs 87 lakh studio. Hard mismatch. The Studio form asks no budget; a budget question would have screened this out before the call.
-- Abhijeet Kanase (Studio ad): "Not looking". Dead. Two days cold when called, so I cannot tell whether he was never a buyer or just cooled off.
-- Vaibhav Trivedi (2BHK, below 1.55 cr): busy, call tomorrow. Open. The only live one of the five.
-VXR44: the form name is a handle and the phone is 1 226 792 2454, a Canadian number (email suggests "Vicky Rane"). Exploring, 6+ months. Possibly an NRI, more likely noise. A WhatsApp message costs nothing; do not count on it.
-Score for the last five leads: 0 warm, 1 open, 2 budget mismatch, 1 not looking, 1 overseas/unknown.
-Standing best open leads, all with one call and nothing since: Amrita Sane (1BHK, 1 cr, Airoli), Darshan Shanbhag (2BHK, callback owed), Nityanand (callback owed), Arvind (2BHK, 1.5 cr, Navi Mumbai), Prem Sharma (1BHK, 1.2 cr, Mulund), Mahendra Shah (2+2, Mulund), and now Vaibhav Trivedi.
+Today's and last night's leads:
+- Manmeet Singh Chhabra (Studio ad, Ghatkopar): "Looking for 1bhk budget 1cr, details shared". He clicked the Studio ad but wants a 1BHK at 1 cr. Open and worth a follow-up; this is a 1BHK lead, treat him as one.
+- Mannu Dada (Studio ad, within 3m on the form): "Not looking for any property". Dead.
+- Gopal Perumal (1BHK ad): repeat lead. He filled the 2BHK form on 25 Sep and the team has logged 20 unanswered dials on that row since. Today he filled the 1BHK form and again did not pick up. He keeps showing interest and never answers; send WhatsApp with the 1BHK details instead of dial number 22.
+- dishapeer (2BHK, below 1.55 cr, within 3m): not yet called.
+
+What the redial batch produced (59 dials, 11 conversations, 48 no answer):
+Live:
+- Nandkumar Vatare 9029952687 (Mulund West): 1BHK, budget 1 cr, "coming Sunday". Confirm the time on Saturday.
+- Ravindra Mane 9870439594 (Dadar): 2BHK, "final budget 1.40 with parking". Came from the 2BHK ad, within 3 months, and his number sits right at this project's 2BHK ceiling. Best new conversation of the day; no visit asked for in the note.
+- Mamta Sahal 9820837510 (Thane): 2BHK, 700+ sq ft, 1.60 cr, details shared. She promised a visit on 20 Nov and did not come; no date this time either.
+- Rohit Jain 7208436977 (Ghatkopar): 1BHK, final budget 80 lakh. First pickup after seven tries. Needs the 1BHK price band to judge.
+- Rakesh Dhopat 8097507202 (Mulund): 1BHK, 66 lakh last, 300+ carpet. Likely under the price.
+- Jyotish Badiyani 8425873716 (visited 14 Nov, 2BHK 1.60): husband out of town, call back in 8 days (12 Dec).
+Closed: Kapil Dalvi (plan dropped, medical), Neha Dedhia (purchased elsewhere), Jagdish Newalkar (wants ready-to-move), Chitra Fule (enquiry by mistake), Ami Paras Shah (wants a proper 1RK, not this).
+Not redialled and should have been: Prem Sharma 9769434384 (1BHK, 1.2 cr, Mulund, "details share visit") and Vipin Kulkarni 9769930080 (2BHK, 1 cr, Bhandup). Both have one note and nothing since.
 
 Cost per verified visit:
-- Rolling 31 days (3 Nov to 3 Dec): Rs 21,542, 103 leads, 5 CRM-verified visits = Rs 4,308 per visit, visit rate 4.9% (baseline 4.5%).
-- November, final: Rs 21,330, 104 leads, 6 visits = Rs 3,555.
-- December to date: Rs 1,885, 8 leads, 0 visits.
-- Since the last visit (Laxman, 19 Nov): 20 Nov to 3 Dec, Rs 9,654, 44 leads, 0 visits, 14 days. SVD entries can trail a visit by a day, so the last day or two could still fill in.
-- Next to leave the window: Anthony Francis (9 Nov, the one booking) on 10 Dec, then Shivdas on 12 Dec. With no new visit by then the 31-day figure goes to about Rs 5,300 and then Rs 7,100 at current spend.
-Sheet claims 5 Facebook-source visits in the 31-day window. 4 verify directly on phone, 1 (Shivdas Shedge) through the known typo. 0 unexplained. Counted as 5.
+- Rolling 31 days (4 Nov to 4 Dec): Rs 21,665, 103 leads, 5 CRM-verified visits = Rs 4,333 per visit, visit rate 4.9% (baseline 4.5%).
+- Sheet claims 6 Facebook-source visits in that window. 4 verify on phone, 1 (Shivdas Shedge) through the known typo, 1 is a direct caller (Babita Sharma, FB call). Counting the direct caller too: Rs 3,611.
+- December to date: Rs 2,567, 12 leads, 0 visits.
+- Since the last verified visit (Laxman, 19 Nov): 20 Nov to 4 Dec, Rs 10,336, 48 leads, 0 verified visits, 15 days.
+- Next to leave the window: Anthony Francis (the one booking) on 10 Dec, then Shivdas on 12 Dec. Without a new visit the 31-day figure goes to roughly Rs 5,400 and then Rs 7,200. Sunday's Nandkumar visit is what keeps it from going there.
 
 DATA INTEGRITY CROSS-CHECK
-- Forward check (CRM leads since 1 Oct with no sheet phone match): 4, back to the standing set now that yesterday's three are typed. Rikin Gandhi 9867932469, Milind Jadhav 9867798610, Latasha Parab 9769562409, Vijay Gopalani (typo row: sheet 8097193237, CRM 8097193437).
+- New SVD row 141: Babita Sharma 8850511846, 1BHK, visit date 28/11/2026, marked "FB call", confirmed and sent to Meta on 4 Dec 11:26AM. No CRM record, which is expected for a direct caller, so it is not an integrity flag. Two things to note: it was entered six days after the visit, and the serial number cell is blank. For six days my reports said "no visit of any kind since 19 Nov"; that was true of the sheet, not of the site.
+- Forward check (CRM leads since 1 Oct with no sheet phone match): 5. The standing four (Rikin Gandhi 9867932469, Milind Jadhav 9867798610, Latasha Parab 9769562409, Vijay Gopalani typo: sheet 8097193237, CRM 8097193437) plus dishapeer, who is 20 minutes old.
 - Reverse check (sheet rows since 1 Oct not in CRM): 3, unchanged. Vijay Gopalani (the typo), Hetal Satra 9920291800, Narendra Thakkar 9892789368.
-- Match rate for CRM leads since 1 Nov: 98% (110 of 112).
-- Typo scan: no new pair. VXR44's 11-digit cell (12267922454) is the country code plus the number, not a typo; it matches the CRM.
-- SVD tab: no new row. Last row is Laxman Kinlekar, 19 Nov. Row 137 Shivdas Shedge still carries 9820900416 (CRM 9820900146).
-- Status column blank on every row from 2010 onward (36 leads now).
-- Campaign vs CRM tabs: 3 campaigns spending, 4 CRM tabs present. Meta and CRM agree for today (2) and yesterday (1).
+- Match rate for CRM leads since 1 Nov: 113 of 116 (97%).
+- Typo scan: no new pair.
+- Name check: the CRM has Manmeet's name in Gurmukhi script; the sheet has "Manmeet singh". Same phone, same person.
+- SVD row 137 Shivdas Shedge still carries 9820900416 (CRM 9820900146).
+- Status column blank on every row from 2010 onward (39 leads now).
+- Campaign vs CRM tabs: 3 campaigns spending, 4 CRM tabs present. Meta and CRM agree for today (3) and yesterday (3).
 
 DIAGNOSTIC STEPS
-1. Sales, Friday by 11AM: Vaibhav Trivedi 9987087448. He asked for a call "tomorrow". He is the only open lead from this week's intake; do not let this become the fifth missed callback.
-2. Sales, tonight or Friday morning: the four callbacks already owed. Darshan Shanbhag 9029801416, Nityanand 9594156041, Amrita Sane 9819271875 (ask if she will travel from Airoli; book the visit if yes), Jigna Shah Vira 9920993006.
-3. Keval: add a budget question to the Studio form, the same one the 2BHK and 1BHK forms carry. Today a 25 to 30 lakh buyer came through a form that never asked. It costs nothing and it tells the team who to call first.
-4. Sales: the redial batch, 15 names with one dial and nothing since (Ami Paras Shah, Ravindra Mane, Kalpana Marvadi, Nilesh Rajpure, Kadambari Karbhari, Riya R Dalvi, Rajesh, Bhavin K Chudasama, Jigna Shah Vira, Rakesh Dhopat, Narendra Amratlal Shah, Arvind, Prem Sharma, Chitra Fule, Vinit Soni). The last visit came the day after the 19 Nov batch of 76 redials. Thirteen days without one, fourteen days without a visit.
-5. Keval: who covers inbound leads when the regular person is out? Wednesday had none, and it turned a same-day call into a 30 to 47 hour one for three leads.
-6. Agency: watch Studio's click rate on Friday's full-day numbers before deciding anything. Second 1BHK creative stays on the list. No budget change today.
+1. Sales, Saturday: confirm Nandkumar Vatare 9029952687 for Sunday with a time, and send the location. A promised visit with no time is how Mamta Sahal's 20 Nov visit was lost.
+2. Sales, Saturday: Ravindra Mane 9870439594. 2BHK at 1.40 with parking is a number this project can meet. Invite him this weekend instead of leaving it at "details shared".
+3. Sales, tonight or Saturday 10AM: dishapeer 9820115186 (2BHK, within 3 months). Then second attempts at a different hour for Vaibhav Trivedi, Amrita Sane, Darshan Shanbhag and Nityanand; all four were "Busy" or "Ringing" today. Add Prem Sharma 9769434384, who was missed in the batch.
+4. Agency: brief a second Studio creative. Click rate has fallen four days running from 3.95% to about 2% with frequency at 1.2. Keep the current ad running alongside; no budget change.
+5. Sales: repeat the batch on a different weekday and hour. 48 of 59 dials went unanswered on a Friday afternoon. Try Sunday late morning for the "Busy" names; Bhavin K Chudasama asked for a Sunday call.
+6. Keval: the 1BHK price band. Four of today's conversations are 1BHK buyers between 66 lakh and 1 cr (Rakesh, Rohit, Nandkumar, Manmeet), and I cannot tell you which of them are real without it.
 
 ANYTHING ELSE
-Today's catch-up shows what delay costs in a different way: of the three leads called two days late, none was alive by the time the phone rang. Two were never buyers for this project, and that is exactly the information the team needed on Tuesday night, not Thursday afternoon, so the time could go to Darshan, Nityanand and Amrita instead.
-The team is still writing first notes without a date or time. Today I could only measure lag because the sheet's save history happened to bracket it. One habit fixes that: "3/12 4:15pm Ringing".
-Leads keep arriving outside office hours: 7 of the last 10 forms came between 7:30PM and 5:10AM.
-Housekeeping: the scheduler asked for yesterday's date; this report is filed under 2026-12-03 (run date), as in every prior run. The scheduler points to CLAUDE.md, which does not exist; the spec is CLAUDE-crossref-routine.md.
+Today shows what the sheet looks like when the team works it: 59 dials produced 11 conversations and one visit date. The last verified visit (Laxman, 19 Nov) came during the previous batches (17 and 19 Nov). Fourteen days passed between the two batches, during which 44 leads came in. A weekly batch should be the floor.
+Site visits are being entered late. Babita Sharma's 28 Nov visit reached the sheet on 4 Dec. If visits are typed days later, the visit count in any daily report is a lower bound for the last week, and Meta gets the conversion signal a week late as well. Ask the team to enter the SVD row on the day of the visit.
+The team wrote the date on every redial note today. Adding the time ("4/12 4:15pm Busy") would let me report exact call times instead of ranges.
+Housekeeping: the scheduler asked for yesterday's date; this report is filed under 2026-12-04 (run date), as in every prior run. The scheduler points to CLAUDE.md, which does not exist; the spec is CLAUDE-crossref-routine.md.
