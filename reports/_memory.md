@@ -1,26 +1,21 @@
 # Routine memory - read at the start of every run, update at the end
 # Rewritten fresh each run (spec: keep under ~40 lines). Older daily blocks live in git history and in reports/*.md.
 
-## Added 2026-12-04 (run, ~7PM IST Fri; filed as 2026-12-04 = run date per spec)
-- REDIAL BATCH DONE 4 Dec: 59 notes dated 4/12/26 (55 Facebook tab rows 1940-2042, 4 SVD). Dated notes by day: 19 Nov 76, 20 Nov 10, 21 Nov-3 Dec 0, 4 Dec 59. 11 conversations, 48 no answer. Team now DATES redial notes (first notes still undated).
-- PROMISED VISIT: Nandkumar Vatare 9029952687 row 2009, 1BHK 1cr, "coming sunday" = 6 Dec. Check SVD on 6/7 Dec runs (SVD entries can lag days).
-- Live from batch: Ravindra Mane 9870439594 row 2038 (2BHK, final 1.40 with parking, Dadar; best), Mamta Sahal 9820837510 row 2005 (2BHK 700+ 1.60, details shared, no date), Rohit Jain 7208436977 row 1966 (1BHK 80L final), Rakesh Dhopat row 2022 (1BHK 66L, 300+ carpet), Jyotish Badiyani SVD row 139 (husband away, call back ~12 Dec).
-- Closed in batch: Kapil Dalvi (medical), Neha Dedhia (purchased), Jagdish Newalkar (wants RTM), Chitra Fule (mistake), Ami Paras Shah (wants proper 1RK).
-- Dialled 4 Dec, not reached (Busy/Ringing): Vaibhav Trivedi row 2042, Darshan Shanbhag 2040, Nityanand 2034, Amrita Sane 9819271875 row 2039, Jigna Shah Vira 2027, Arvind 2026, Mahendra Shah 2028, Bhavin K Chudasama 2032 (asked for Sunday call), Kalpana Marvadi 2041, Laxman (SVD 140), Sahil (SVD 135). Second attempt at a different hour recommended.
-- NOT in batch, one note only: Prem Sharma 9769434384 row 2025 (1BHK 1.2cr Mulund), Vipin Kulkarni 9769930080 row 2012 (2BHK 1cr Bhandup).
-- New leads: Mannu Dada 7720993014 row 2047 "Not looking for any property" (dead). Manmeet Singh Chhabra 9029131371 row 2048 (CRM name in Gurmukhi; Studio ad, Ghatkopar) "Looking for 1bhk budget 1cr details shared" = open. Gopal Perumal 7039662561 row 2049 "Busy , Ringing" = RE-LEAD (old row 1808, 25 Sep 2BHK, 20 unanswered dials); contact_history bracket for him is the old row, unusable. dishapeer 9820115186 (2BHK 36 Seconds, within 3m, below 1.55cr) arrived 6:38PM 4 Dec, NO ROW at 7PM: check first on 5 Dec.
-- SPEED WIN: Mannu (9:52PM Thu) and Manmeet (1:10AM Fri) both typed + noted by Fri 11:56AM. First morning dials seen. Check whether it repeats Saturday.
-- VXR44 row 2045: note cell filled with dashes 4 Dec. Closed, stop tracking.
-- Sheet Created dates off by one again: Manmeet and Gopal entered 3/12, arrived 4/12.
-- NEW SVD ROW 141: Babita Sharma 8850511846, 1BHK, visit 28/11/2026, "FB call", Meta-sent 4/12 11:26AM, serial blank, no CRM (legit direct caller). Entered SIX days late.
-- 4 Dec at 7PM: Rs 469, 3 leads (Studio 1, 1BHK 1, 2BHK 1). 3 Dec full day: Rs 735, 3 leads.
-- Rolling 4 Nov-4 Dec: Rs 21,665, 103 leads, 5 verified visits = Rs 4,333 (4.9%); with Babita FB-call 6 = Rs 3,611. Next out: Anthony Francis (9 Nov) on 10 Dec (~Rs 5,400 after), Shivdas (11 Nov) on 12 Dec (~Rs 7,200). Dec MTD at 7PM 4 Dec: Rs 2,567, 12 leads, 0 visits. No CRM-verified visit since Laxman 19 Nov; 20 Nov-4 Dec Rs 10,336, 48 leads (15 days). NOVEMBER FINAL: Rs 21,330, 104 leads, 6 verified visits = Rs 3,555.
-- Still open: Rikin Gandhi 9867932469 NO ROW (day 22). Ashok Thakkar no note since 11/11. Mitesh Madnani since 13/11. Ankit Rai since 17/11. Vidyanand Pathak (SVD 138) none since 16 Nov, not in batch. SVD row 137 Shivdas still 9820900416.
-- Ads 7d (27 Nov-3 Dec) CPL: Studio Rs 146 (CTR 3.05), 1BHK Rs 258 (CTR 3.08), 2BHK Rs 273 (CTR 2.39). Account Rs 206 (24 leads).
-- STUDIO CTR: 3.95 (1 Dec) -> 2.90 (2 Dec) -> 2.09 (3 Dec full) -> 1.70 (4 Dec at 7PM). Freq 1.2, CPM flat. RECOMMENDED a second Studio creative on 4 Dec (no pause, no budget change). On 5 Dec restate 4 Dec full-day CTR; do not repeat the recommendation at length, just track whether acted on.
-- 1BHK CTR 3.41 (3 Dec), 3.39 (4 Dec). Fine. Today's CPM Rs 365 vs Rs 287 week: watch. Hindi 30d freq 3.24, reach 7,530. Second 1BHK creative still on the list.
-- 2BHK: 36 Seconds 4.22% today with a lead; hooks weak. 30d per ad: 1BHK Hindi Rs 190 (36), Studio Rs 204 (37), 36 Seconds Rs 234 (21), Legacy Rs 295 (3), connectivity Rs 332 (3).
-- Pending with Keval: 1BHK price band (now blocks judging 5 live leads: Rakesh 66L, Rohit 80L, Nandkumar 1cr, Manmeet 1cr, Babita); why no sheet activity 2 Dec; budget question on Studio form; Mahendra 2+2 question; weekly redial batch; SVD rows entered on visit day; time on notes.
-- Integrity: forward misses 4 standing (Rikin, Milind Jadhav, Latasha Parab, Vijay Gopalani typo) + dishapeer (new, expect typed 5 Dec). Reverse 3 unchanged (Vijay typo, Hetal Satra, Narendra Thakkar). Match since 1 Nov 113/116. Status column blank on rows 2010+ (39 leads). Malformed Created: row 2011 "23/112026", row 1979 "1111/2026": list recent rows by phone match or row position, never by date filter.
-- DASHBOARD FIX STILL NOT ON MAIN: build_dashboard.py line 211 matches only "facebook"/"facebbok"; fuzzy fix lives on branch claude/wizardly-carson-ocsvja. Re-flagged 4 Dec.
-- Setup: python3 -m pip install --ignore-installed cffi cryptography google-api-python-client google-auth google-auth-httplib2 openpyxl, then fetch (about 1 min). Scheduler asks yesterday's date: file under run date. CLAUDE.md = CLAUDE-crossref-routine.md. Account status via direct Graph call: 1 (active).
+## Added 2026-12-05 (run, ~7PM IST Sat; filed as 2026-12-05 = run date per spec)
+- SUNDAY 6 Dec: Nandkumar Vatare 9029952687 row 2009 (1BHK 1cr) promised visit "coming sunday". NOT confirmed on 5 Dec (no note). Check SVD on 6/7/8 Dec runs (SVD can lag days).
+- Warm leads NOT touched 5 Dec: Ravindra Mane 9870439594 row 2038 (2BHK 1.40 w/ parking, best), Mamta Sahal 9820837510 row 2005, Bhavin K Chudasama 8369493155 row 2032 (asked Sunday call), Vaibhav 2042, Amrita Sane 2039, Darshan 2040, Nityanand 2034, Jigna 2027, Prem Sharma 9769434384 row 2025, Vipin Kulkarni 9769930080 row 2012. Check 6 Dec.
+- 5 Dec redial batch: 21 dials dated 5/12/26, all on 7-23 Oct leads (rows 1857-1917), 0 answers. Batch order is reversed (cold first, warm skipped): flagged as diagnostic #4. Dated notes: 19 Nov 76, 20 Nov 7, 4 Dec 55+4 SVD, 5 Dec 21.
+- New leads: Dhupesh Jain 8879371555 row 2051 (2BHK 36 Seconds, within 3m, South Mumbai, 1.20 w/ parking, IN budget; no visit ask yet). dishapeer 9820115186 row 2050 (Vashi, 2BHK 1.50, slightly over ceiling).
+- SPEED: Dhupesh noted <1h10m (arrived 10:54, by 12:04 save). dishapeer overnight <17h26m. 4 straight fresh leads typed+called by noon (Mannu, Manmeet, dishapeer, Dhupesh). Credit given; watch Sunday/Monday.
+- Jyotish Badiyani SVD row 139: callback ~12 Dec (husband away).
+- 5 Dec at 7PM: Rs 362, 1 lead (2BHK). 4 Dec full day: Rs 596, 3 leads. Budgets: Studio 250, 2BHK 225, 1BHK 225 = Rs 700/day; spend 415-927 over 12 days, no delivery issue.
+- Rolling 5 Nov-5 Dec: Rs 21,378, 101 leads, 5 verified = Rs 4,276 (5.0%); +Babita FB call 6 = Rs 3,563. Out next: Anthony Francis 10 Dec (~Rs 5,400 after), Shivdas 12 Dec (~Rs 7,200). Dec MTD Rs 3,060, 13 leads, 0 visits. No CRM-verified visit since Laxman 19 Nov (20 Nov-5 Dec Rs 10,828, 49 leads, 16 days). NOVEMBER FINAL: Rs 21,330, 104 leads, 6 verified = Rs 3,555.
+- STUDIO CTR: 3.95 (1 Dec), 2.90, 2.09, 1.99 (4 Dec full), 1.87 (5 Dec 7PM). Freq/CPM flat. 2nd Studio creative recommended 4 Dec; not live as of 5 Dec. Track only, don't re-argue.
+- 2BHK 36 Seconds: last 3 2BHK leads; 20/26 in 30d. 1BHK Hindi CTR 3.10, CPM back to Rs 251.
+- Lead volume: 1-5 Dec 13 leads (Rs 3,060) vs 26-30 Nov 18 (Rs 3,455).
+- Still open: Rikin Gandhi 9867932469 NO ROW (day 23). Ashok Thakkar no note since 11/11. Mitesh Madnani since 13/11. Ankit Rai since 17/11. Vidyanand Pathak (SVD 138) since 16 Nov. SVD 137 Shivdas still 9820900416. Gopal Perumal re-lead (row 2049, old 1808): suggest WhatsApp.
+- Row 1975 Mitesh Thakkar: "4/11/26 Busy" after 19/11 = mistyped 4/12.
+- Pending with Keval: 1BHK price band (blocks Nandkumar 1cr, Rohit 80L, Rakesh 66L, Manmeet 1cr); budget question on Studio form; Mahendra 2+2; weekly redial batch (warm first); SVD rows on visit day; time on notes.
+- Integrity: forward 4 standing (Rikin, Milind Jadhav, Latasha Parab, Vijay Gopalani typo). Reverse 3 (Vijay typo, Hetal Satra, Narendra Thakkar). Match since 1 Nov 115/117. Status blank rows 2010+ (42). Malformed Created: row 2011 "23/112026", row 1979 "1111/2026".
+- DASHBOARD FIX STILL NOT ON MAIN: build_dashboard.py matches only "facebook"/"facebbok"; fuzzy fix on branch claude/wizardly-carson-ocsvja.
+- Setup: python3 -m pip install --ignore-installed cffi cryptography google-api-python-client google-auth google-auth-httplib2 openpyxl, then fetch (~1 min). Scheduler asks yesterday's date: file under run date. CLAUDE.md = CLAUDE-crossref-routine.md. Account status via direct Graph call: 1 (active); campaigns endpoint gives daily_budget.
