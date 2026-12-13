@@ -8,6 +8,7 @@ offline with no server. Every reports/YYYY-MM-DD.md is embedded in the Reports
 section, so the archive travels with the file.
 """
 import html
+import difflib
 import json, os, re, glob
 from datetime import datetime, timedelta, timezone
 
@@ -207,11 +208,16 @@ def build():
         # (2026-09-05 learned rule; Nityanand Singh's row still carries it, uncorrected,
         # as of 2026-09-19). A naive "facebook" substring check silently drops these rows
         # from the visit count entirely. Match both spellings.
-        src_l = (r[i_src] if len(r) > i_src else "").lower()
-        if not vd or ("facebook" not in src_l and "facebbok" not in src_l):
-            continue
+        # 2026-12-13: match the source fuzzily ("Fcaebook", "Facebookk" both seen), and
+        # also keep a row whose Source cell is BLANK when its phone is a real CRM lead
+        # (Aakash Somaiya's 13 Dec visit was entered with no source and was being dropped).
+        src_l = (r[i_src] if len(r) > i_src else "").strip().lower()
         ph = normphone(r[i_num])
         crm = crm_by_phone.get(ph)
+        is_fb = ("fb" in src_l or
+                 difflib.SequenceMatcher(None, src_l, "facebook").ratio() >= 0.75)
+        if not vd or not (is_fb or (not src_l and crm)):
+            continue
         # "FB call" anywhere in the row is the team's marker for a direct caller: saw the ad,
         # skipped the OTP form, phoned and visited. Per Keval (19 Aug) these are legitimate
         # ad-driven conversions — a form/CRM record is exactly what they can't have, so their
