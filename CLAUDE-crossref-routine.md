@@ -529,6 +529,12 @@ the list. Commit message must say what was learned in one line.
   `account_status: 1`, `balance: "102108"`, matching the real spend/leads that appeared in
   `today_campaigns` the same run — the two signals should always be cross-checked against each
   other, not just against `data.json`.
+  (2026-12-14: delivery can also halt with `account_status` 1 and everything ACTIVE. All three
+  campaigns went to zero impressions at ~9:15AM IST. When today's spend at 7PM is under half of
+  yesterday's same-hour figure, pull `insights` with
+  `breakdowns=hourly_stats_aggregated_by_advertiser_time_zone` for today and yesterday before
+  writing anything; a hard stop in one hour across all campaigns is an account-level halt, and
+  it is the headline.)
 - 2026-08-29: `sheet.contact_history` returned 100% null brackets for every lead, every run, for
   4 straight days (26-29 Aug) — previously assumed to be thinning Drive revision coverage (a
   real, separate, still-true trend: revisions_scanned fell 8→6→4 over the same days). The ACTUAL
