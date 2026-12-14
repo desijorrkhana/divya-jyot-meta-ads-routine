@@ -1,21 +1,22 @@
 # Routine memory - read at the start of every run, update at the end
 # Rewritten fresh each run (spec: keep under ~40 lines). Older daily blocks live in git history and in reports/*.md.
 
-## Added 2026-12-13 (run, ~7PM IST Sun; filed as 2026-12-13 = run date per spec)
-- VISIT: Aakash Somaiya 9833644712 (CRM, 1BHK Hindi form Fri 11 Dec 8:50PM, IG) visited Sun 13 Dec, SVD row 142, Meta-sent 6:40PM. Wants 2BHK, budget not disclosed (form >1.2cr). SVD row has BLANK Source, no serial, name "Akash". Check 14 Dec: post-visit note on SVD 142, Source filled in.
-- HOT, STILL UNCALLED: Deepa Badiyani 8652462910 row 2067 (already visited w/ Jyotish Badiyani 8425873716, SVD 139, 2BHK 1.60). No note since first call 12 Dec. Asked Manjit sir again. Do NOT count as a new visit.
-- Sunday promises with nothing logged: Parul Thakkar 9821537334 row 2065, Chirag Shukla row 1965 (no call since 6 Dec), Siddhesh More row 2057. Look for late SVD rows.
-- SKIPPED 5 DAYS RUNNING: Ravindra Mane 2038, Dhupesh Jain 2051, Prem Sharma 2025, Vipin Kulkarni 2012, Suresh Jain 2058. 13 Dec sweep ran rows 1942-2053 and dialled neighbours of each. Hypothesis told to Keval: rows with a real conversation are treated as done. Escalated 5 times.
-- 13 Dec sweep stopped at row 2053 by 7PM; rows 2054-2067 not dialled (Rajendra 2054, Roshani 2059, Jigar 2060, Amrita 2062, Neha 2064, Parul, Ram Ram 2066, Deepa). Check if evening calls filled in.
-- Hitesh Pandya row 2004 "Call back today pm" (13 Dec). dishapeer 2050 call back after 15 days (~28 Dec).
-- Manmeet Singh 2048 (do-not-call since 8 Dec) dialled 11 and 13 Dec, not marked Dead.
-- Dated notes Dec: 4:55, 5:23, 6:77, 7:1, 8:85, 9:93, 10:5, 11:65, 12:19, 13:63 as of 7PM.
-- 12 Dec full: Rs 547, 2 leads. 13 Dec at 7PM: Rs 658, 1 lead (MAHOHAR SHIGWAN 9869009031 row 2069, 1BHK, exploring, <1cr, called <57 min, Ringing).
-- 2BHK weakest on 7d: CTR 2.19%, CPL Rs 393, freq 2.09; 36 Seconds 30d freq 3.1. No new ad. Brief stands (parking angle).
-- 1BHK: 7d CTR 2.89%, CPM Rs 383 on 13 Dec (7d Rs 288) - watch. Hindi 30d freq 3.2. Gujarati no delivery. Studio healthy (30d Rs 180 CPL).
-- Rolling 14 Nov-13 Dec: Rs 20,607, 86 leads, 3 verified (Jyotish 14 Nov, Laxman 19 Nov, Aakash 13 Dec) = Rs 6,869 (3.5%); +Babita = Rs 5,152. Jyotish leaves on 14 Dec run, Laxman on 19 Dec run. Dec MTD Rs 8,678, 32 leads, 1 visit.
-- Still open: Rikin Gandhi 9867932469 NO ROW (day 31). SVD 137 Shivdas still 9820900416. Post-visit asks: Laxman 90L w/ parking, Babita 450+ carpet, Kapil 23k/sqft.
-- Pending with Keval: Kapil floor; 1BHK price band; Suresh broker attribution; budget question on Studio form; time on notes; named owner for the skipped list; merge of dashboard fix.
-- Integrity: forward 4 standing (Rikin, Milind Jadhav, Latasha Parab, Vijay Gopalani typo). Reverse 3 (Vijay typo, Hetal Satra, Narendra Thakkar). Match since 1 Nov 134/136. Malformed: rows 1979, 2011, 2052; row 2061 serial 890 should be 899.
-- DASHBOARD FIX NOT ON MAIN: main's build_dashboard.py keeps only Source containing "facebook"/"facebbok", so it drops Laxman ("Fcaebook") and Aakash (blank). Fix (fuzzy source + blank-source-with-CRM-match) committed on branch claude/wizardly-carson-b8nhv1 on 13 Dec; older one on claude/wizardly-carson-ocsvja. Needs Keval to merge. Check git log origin/main -- build_dashboard.py.
-- Setup: python3 -m pip install --ignore-installed cffi cryptography google-api-python-client google-auth google-auth-httplib2 openpyxl; fetch ~50s. Scheduler asks yesterday's date: file under run date. CLAUDE.md = CLAUDE-crossref-routine.md. Account check: GET /act_<id>?fields=account_status,balance and /adsets?fields=name,effective_status,updated_time.
+## Added 2026-12-14 (run, ~7PM IST Mon; filed as 2026-12-14 = run date per spec)
+- DELIVERY HALT: all 3 campaigns stopped ~9:15AM IST 14 Dec. Zero impressions 10AM-7PM, Rs 153 by 7PM (vs Rs 658 on 13 Dec). account_status 1, disable_reason 0, balance 62268, spend_cap 0, all campaigns/adsets/ads ACTIVE, no rules, last billing charge 13 Dec Rs 1,000 ok. Cause not visible via API. Keval notified (push + Telegram). FIRST THING 15 Dec: hourly breakdown (insights breakdowns=hourly_stats_aggregated_by_advertiser_time_zone) for 14 and 15 Dec; did delivery resume, and when.
+- samir 9869027318: Studio form 14 Dec 5:09PM (within 3m), row 2070, reached same day "details shared", budget not disclosed. Re-lead of 15 Oct 1BHK row 1882 (21 dials, Cold). Meta showed 0 leads for 14 Dec at 7PM; check whether it credits him later. Track next call.
+- Roshani Singh 7666727250 row 2059: 1BHK 1cr, coming Sat/Sun (19-20 Dec). Kapil Chheda row 2055: call back Fri 18 Dec. Hitesh Pandya 2004: next week call back. dishapeer 2050: ~28 Dec.
+- Badiyani family: CLOSED as an escalation. Worked on SVD row 139 (Jyotish 8425873716): 12/12 third visit done, 13/12 Manjeet sir connected. Deepa's own row 2067 stays empty. LESSON: for a family with two numbers read both rows (and SVD) before saying uncalled. Repeat visit, not a new visit.
+- Aakash Somaiya SVD 142: Source/serial fixed; 14/12 Ringing. Budget still unknown.
+- Jigar Shah 2060 = broker. Manmeet Singh 2048 do-not-call, not dialled 14 Dec, not marked Dead.
+- No call: Chirag Shukla 1965 since 6 Dec. Parul Thakkar 2065 switched off 14 Dec, no visit row.
+- SKIPPED 6 DAYS RUNNING: Ravindra Mane 2038, Dhupesh Jain 2051, Prem Sharma 2025, Vipin Kulkarni 2012, Suresh Jain 2058. 14 Dec sweep ran 2054-2069 and stepped over 2058. Escalated 6 times.
+- Dated notes Dec: 4:55, 5:23, 6:77, 7:1, 8:85, 9:93, 10:5, 11:65, 12:21, 13:65, 14:12 as of 7PM.
+- 13 Dec full: Rs 906, 1 lead. 14 Dec at 7PM: Rs 153, Meta 0 leads, CRM 1.
+- 2BHK weakest on 7d: CTR 2.21%, CPL Rs 391, freq 2.12; 36 Seconds 30d freq 3.08. No new ad. Brief stands (parking angle) but only after delivery is back.
+- 1BHK: CPM Rs 369 on 13 Dec (7d Rs 292), second high day. Hindi 30d freq 3.18. Studio 30d Rs 191 CPL.
+- Rolling 15 Nov-14 Dec: Rs 20,628, 84 leads, 2 verified (Laxman 19 Nov, Aakash 13 Dec) = Rs 10,314 (2.4%); +Babita = Rs 6,876. Laxman leaves on 19 Dec run. Dec MTD Rs 9,078, 32 Meta leads (33 CRM), 1 visit.
+- Still open: Rikin Gandhi 9867932469 NO ROW (day 32). SVD 137 Shivdas still 9820900416. Post-visit asks: Laxman 90L w/ parking, Babita 450+ carpet, Kapil 23k/sqft.
+- Pending with Keval: Ads Manager check on the halt; Kapil floor; 1BHK price band; Suresh broker attribution; budget question on Studio form; time on notes; named owner for the skipped list; merge of dashboard fix.
+- Integrity: forward 4 standing (Rikin, Milind Jadhav, Latasha Parab, Vijay Gopalani typo). Reverse 3 (Vijay typo, Hetal Satra, Narendra Thakkar). Match since 1 Nov 135/137. Malformed: rows 1979, 2011, 2052; row 2061 serial 890 should be 899.
+- DASHBOARD FIX NOT ON MAIN: main's build_dashboard.py (line ~211) keeps only Source containing "facebook"/"facebbok", so it drops Laxman ("Fcaebook"). Aakash now shows (Source filled). Fix sits on branch claude/wizardly-carson-b8nhv1. Needs Keval to merge.
+- Setup: python3 -m pip install --ignore-installed cffi cryptography google-api-python-client google-auth google-auth-httplib2 openpyxl; fetch ~50s. Scheduler asks yesterday's date: file under run date. CLAUDE.md = CLAUDE-crossref-routine.md. Account check: GET /act_<id>?fields=account_status,balance,disable_reason and /activities?since=... for billing events.
