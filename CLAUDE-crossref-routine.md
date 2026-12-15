@@ -535,6 +535,10 @@ the list. Commit message must say what was learned in one line.
   `breakdowns=hourly_stats_aggregated_by_advertiser_time_zone` for today and yesterday before
   writing anything; a hard stop in one hour across all campaigns is an account-level halt, and
   it is the headline.)
+  (2026-12-15: that 14 Dec "halt" was half reporting lag. Refetched next day, the same hours showed
+  Rs 21 across 10AM-4PM and normal delivery from 5PM; the 7PM total was Rs 287, not Rs 153. Same-day
+  hourly insights can run hours behind. Report a same-day gap as "Meta shows no delivery since X,
+  figure can lag", and only call it a halt once the next day's refetch confirms it.)
 - 2026-08-29: `sheet.contact_history` returned 100% null brackets for every lead, every run, for
   4 straight days (26-29 Aug) — previously assumed to be thinning Drive revision coverage (a
   real, separate, still-true trend: revisions_scanned fell 8→6→4 over the same days). The ACTUAL
