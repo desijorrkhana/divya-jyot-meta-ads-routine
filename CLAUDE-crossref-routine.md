@@ -464,6 +464,9 @@ the list. Commit message must say what was learned in one line.
   comparing — recompute "yesterday" from the freshly pulled data.json, and when the delta is large,
   attribute it to the 7PM cutoff by default rather than an unexplained Meta revision, unless the specific
   late-arriving leads/spend can't account for the gap.
+  (2026-12-19: `meta.last30_daily_campaigns` already contains TODAY's partial row. The 18 Dec report
+  added `today_campaigns` on top and overstated the 30-day and month-to-date spend by one day's
+  spend, Rs 504. Sum rolling and MTD windows from `last30_daily_campaigns` alone, filtered by date.)
   **UPDATE 2026-09-18 — the same class of lag also applies to SVD (site-visit) entries, not just leads,
   and it can make a real multi-day "zero visit" streak look worse than it is.** The 17 Sep report (and
   `_memory.md`) flagged 5 straight zero-site-visit days (13-17 Sep) as past the threshold for escalating
