@@ -542,6 +542,8 @@ the list. Commit message must say what was learned in one line.
   Rs 21 across 10AM-4PM and normal delivery from 5PM; the 7PM total was Rs 287, not Rs 153. Same-day
   hourly insights can run hours behind. Report a same-day gap as "Meta shows no delivery since X,
   figure can lag", and only call it a halt once the next day's refetch confirms it.)
+  (2026-12-20: Saturdays run low every week: Rs 587, 415, 434, 548, 443 on the five Saturdays to
+  19 Dec, against Rs 650-830 on weekdays and Rs 900+ on Sundays. A thin Saturday is not a halt.)
 - 2026-08-29: `sheet.contact_history` returned 100% null brackets for every lead, every run, for
   4 straight days (26-29 Aug) — previously assumed to be thinning Drive revision coverage (a
   real, separate, still-true trend: revisions_scanned fell 8→6→4 over the same days). The ACTUAL
