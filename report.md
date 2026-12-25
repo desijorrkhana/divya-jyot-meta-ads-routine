@@ -114,6 +114,6 @@ DIAGNOSTIC STEPS
 5. Agency: no budget change. On the Studio ad, say "studio" and the Rs 87 lakh price in the first line of copy, to cut down on 1BHK enquiries. Have a new 2BHK hook ready, since "36 Seconds" is at 3.28 frequency.
 
 ANYTHING ELSE
-Wednesday to Friday, 335 dated notes gave 36 conversations, and most of those were "not interested". Many of the July leads have been dialled 25 times or more. I would drop those to one try a month and put the time into the in-budget list.
+Wednesday to Friday, 335 dated notes gave 35 conversations, and most of those were "not interested". Many of the July leads have been dialled 25 times or more. I would drop those to one try a month and put the time into the in-budget list.
 Still waiting on you, Keval: the 1BHK price band (Pramod walked at Rs 85 lakh, Uresh has Rs 95 lakh), the real all-in 2BHK price, the 2BHK carpet area, the Kapil floor rate, whether broker visits count as ours, Saturday cover, and the merge of the dashboard fix.
 Housekeeping: no report was produced on Thursday 24 Dec; please check the schedule on claude.ai. This report is filed under 2026-12-25 (the run date), as in every earlier run. CLAUDE.md does not exist; the spec is CLAUDE-crossref-routine.md.
