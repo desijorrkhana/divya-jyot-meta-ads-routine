@@ -267,8 +267,11 @@ def fetch_sheets():
         # columns out to col AF holding post-visit follow-up notes (see LEARNED RULES
         # 2026-07-27). Both were cutting off the MOST RECENT contact notes for any lead
         # with more than 4 follow-ups, making actively-worked leads look abandoned.
-        f_fb   = ex.submit(read, sheet_id, "Facebook!A1:AG2500")
-        f_svd  = ex.submit(read, sheet_id, "SVD!A1:AF1200")
+        # 2026-12-25: truncated AGAIN. The tab had grown to 47 columns, so ":AG" hid the newest
+        # notes on 230 rows (138 of the 222 calls dated 23 Dec). A bare tab name returns the
+        # whole used grid, so it can never go stale. Do not put a fixed range back.
+        f_fb   = ex.submit(read, sheet_id, "Facebook")
+        f_svd  = ex.submit(read, sheet_id, "SVD")
         f_leads = {tab: ex.submit(read, LEADS_SHEET_ID, f"{tab}!A1:Z5000") for tab in crm_tabs}
         fb, svd = f_fb.result(), f_svd.result()
         leads_by_tab = {tab: fut.result() for tab, fut in f_leads.items()}
