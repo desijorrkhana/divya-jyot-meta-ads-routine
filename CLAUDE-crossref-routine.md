@@ -518,6 +518,11 @@ the list. Commit message must say what was learned in one line.
   earlier same-date entry. **Standing rule: for `facebook_tab` (and `svd_tab`, already covered
   above), always treat every column after `Feedback` (`Remarks` for SVD) as a follow-up column
   regardless of whether it has header text — never filter by header string.**
+  **UPDATE 2026-12-25 — third time.** The Facebook tab had grown to 47 columns, so `A1:AG2500` hid
+  the newest notes on 230 rows; 23 Dec was reported as 78 calls and was really 222. `fetch_all.py`
+  now reads the bare tab names (whole grid); never reintroduce a fixed range. Call counts in
+  reports before 25 Dec 2026 are too low. Same run: revisions showed Reenu Danani's four notes
+  (14-21 Dec) were all typed in on 24-25 Dec, so write "no note logged", not "not called".
 - 2026-08-09 (UPDATED 08-11): the ad account's `balance` field reaching 0 does NOT mean
   `account_status` flips back to 1 (ACTIVE) at the same time. During the Aug 8-9 billing outage,
   `balance` dropped from ₹7,141.85 to ₹0 between runs while `account_status` stayed 3 (UNSETTLED)
