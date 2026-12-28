@@ -1,101 +1,104 @@
-DIVYA JYOT DAILY SNAPSHOT - 27 Dec 2026 (Sun), midnight to ~7PM IST (partial day)
+DIVYA JYOT DAILY SNAPSHOT - 28 Dec 2026 (Mon), midnight to ~7PM IST (partial day)
 
 HEADLINE
-10 leads today, the most in one day in the last 30, and none has a note from the team. The sheet was last edited on Saturday at 6:32PM. 8 of the 10 say they want to buy within 3 months. Someone should call them tonight.
-
-CALL TONIGHT, IN THIS ORDER
-1. Ajay Barbhaya 9819227920 (Dombivli): 2BHK. Filled the form again at 2:15PM today. In July he said Rs 1.40 cr and "coming Monday", then almost every call went unanswered. He is active again now.
-2. Deepa Badiyani 8652462910 (Mulund West): new form today for a 1BHK, above Rs 1.2 cr, within 3 months. Her 11 Dec row says "already visited", 2BHK, Rs 1.60 cr. Probably the same family as Jyotish Badiyani (third visit 12 Dec, "call after 14 January"). Check who already speaks to them before dialling.
-3. Nayan Shah 9987689576: 2BHK ad, within 3 months.
-4. Alisha 9699120060, Bakula Pandya 7977148623, kanti 9757477413: 1BHK ad, under Rs 1 cr, within 3 months.
-5. Jui Vaat 9870931215: Studio ad, within 3 months. Waiting since 12:21AM.
-6. Dhaval Savla 9821331220 (1BHK, Rs 1.01-1.10 cr) and Aashish Vora 9819275007 (2BHK), both 3-6 months.
-7. Jagannathreddy Reddy 9987252950: third form. In November he wanted a 1BHK over 400 sqft at Rs 80 lakh final. Low priority.
+Vishal Kadam (2BHK, Rs 1.40 cr all in) is lost: he did not like the layout or the construction, and the price was over his budget. If Rs 1.40 cr all in is too low for our 2BHK, most of the names on my "in budget" list are too low as well. Keval, I need the real all-in 2BHK price.
 
 FOLLOW-UP FROM LAST REPORT
-Nothing was logged today, so none of yesterday's actions can be confirmed.
-- Priyanka Jaiswal 7400388305 (2BHK, Rs 1.30 cr) had said she would come today. No visit logged.
-- Vishal Kadam and Reenu Danani: still no note after their visits.
-- The six in-budget 2BHK names: no change.
-- Manisha Shah (form Sat 12:23PM): still no new row, about 30 hours.
-- Sonal Kothari (form 20 Dec): still no new row, day 7. Rikin Gandhi: day 45.
-- Saturday restated on the full day: Rs 421, 3 leads, Rs 140 each (was Rs 365 at 7PM).
+- Sunday's leads: all 11 now have a first note (10 by 7PM, plus Tushar Shinde at 9:32PM). The team spoke to 6 of them. Two 2BHK buyers at Rs 1.50 cr say they are coming next week. Good recovery.
+- Priyanka Jaiswal 7400388305: did not come on Sunday as our lead. Today's note says she "already visited with broker", for a 1BHK (439). She came to us through the 1BHK ad.
+- Reenu Danani 9987406811: still no note since her visit on 25 Dec.
+- Roshani Singh 7666727250: due tomorrow with family. No confirmation call logged today.
+- The six 2BHK names I kept listing: no note today on any of them.
+- Chaitali Bhosale: now says she is coming Saturday or Sunday.
+- Manisha Shah: has her row now. Cut the call, then busy.
+- Purvi Thakkar, Giri and Jwala Singh (FB Call tab): no note today.
+- Sonal Kothari (form 20 Dec): no new row, day 8. Rikin Gandhi: day 46.
+- Sunday restated on the full day: Rs 893, 11 leads, Rs 81 each (was Rs 704 and 10 at 7PM).
 
 THE FUNNEL (today, midnight-7PM IST)
-Spend: Rs 704 (last Sunday at the same hour: Rs 714)
-Impressions: 2,793. Reach: about 2,198 (sum of the three campaigns).
-Clicks: 87, link clicks 55
-Leads: 10, Rs 70 each. Meta and the CRM agree. 6 Instagram, 4 Facebook.
-  Studio 1 (Rs 249)
-  2BHK 4 (Rs 223)
-  1BHK 5 (Rs 232)
-First note logged: 0 of 10
+Spend: Rs 531 (last Monday at the same hour: Rs 562)
+Impressions: 2,395. Reach: about 1,813 (sum of the three campaigns).
+Clicks: 64, link clicks 39
+Leads: 1, Rs 531. Meta and the CRM agree. Instagram.
+  Studio 0 (Rs 183)
+  2BHK 0 (Rs 152)
+  1BHK 1 (Rs 196)
+The one lead is a repeat: Jui Vaat, who also filled the Studio form on Sunday. So no new person today.
+Contacted: tried once today, no answer.
 Site visits logged today: 0
 These numbers will keep moving after 7PM.
 
 AD PERFORMANCE (agency hat)
-Delivery is normal and the account is active. Lead counts checked against the raw action list; no double count. 7 days means 20-26 Dec.
-Studio: CTR 2.67%, CPC Rs 7.55, CPM Rs 202, freq 1.26, reach 977. Saturday CTR 1.90%. 7 days Rs 1,746, 13 leads = Rs 134, CTR 2.31%, freq 1.86.
-2BHK: CTR 3.32%, CPC Rs 10.12, CPM Rs 336, freq 1.31, reach 504. Saturday CTR 1.85%. 7 days Rs 1,573, 7 leads = Rs 225, CTR 2.44%, freq 2.45. All 4 leads came from "36 Seconds" on Rs 194. Its 30-day frequency is 3.35, still the highest in the account.
-1BHK: CTR 3.57%, CPC Rs 7.25, CPM Rs 258, freq 1.25, reach 717. Saturday CTR 2.25%. 7 days Rs 1,572, 13 leads = Rs 121, CTR 2.58%, freq 2.04. Hindi ad 4 leads, Gujarati ad 1 (Deepa) on almost no spend.
-CTR recovered on all three, so Saturday's dip was not fatigue. The spend matches last Sunday's, but the leads doubled (5 on the full day last Sunday). One good day is not a trend.
+Delivery is normal every hour and the account is active. Lead count checked against the raw action list; no double count. 7 days means 21-27 Dec.
+Studio: CTR 2.12%, CPC Rs 7.96, CPM Rs 169, freq 1.31, reach 826. Sunday CTR 2.40%. 7 days Rs 1,764, 13 leads = Rs 136, CTR 2.42%, freq 1.82.
+2BHK: CTR 3.22%, CPC Rs 7.23, CPM Rs 233, freq 1.35, reach 483. Sunday CTR 3.47%. 7 days Rs 1,559, 11 leads = Rs 142, CTR 2.75%, freq 2.45.
+1BHK: CTR 3.04%, CPC Rs 9.80, CPM Rs 298, freq 1.31, reach 504. Sunday CTR 3.48%. 7 days Rs 1,554, 15 leads = Rs 104, CTR 2.73%, freq 2.08.
+People are still clicking, so one lead looks like a slow day and not a tired ad. Two days like this in a row would be worth a look.
+2BHK hooks over 30 days: "36 Seconds" Rs 5,024, 28 leads, 2 visits, freq 3.36 (highest in the account). "29 Seconds connectivity" Rs 1,039, 1 lead, no visit. That second hook is not working as a backup.
 
 SPEED-TO-LEAD (sales hat)
-Precision: the "no note" finding is solid. I re-read the live sheet at 7:02PM and checked its edit history. Calls made but not yet typed in would not show.
-Name - Arrived in Meta - First note - Waiting at 7:02PM
-Jui Vaat (Studio, within 3 months) - 12:21AM - none - 18 hr 41 min
-Aashish Vora (2BHK, 3-6 months) - 8:03AM - none - 10 hr 59 min
-kanti (1BHK, within 3 months) - 10:31AM - none - 8 hr 31 min
-Dhaval Savla (1BHK, 3-6 months) - 11:29AM - none - 7 hr 33 min
-Deepa Badiyani (1BHK, within 3 months) - 11:54AM - none - 7 hr 8 min
-Ajay Barbhaya (2BHK, within 3 months) - 2:15PM - none - 4 hr 47 min
-Jagannathreddy Reddy (2BHK, within 3 months) - 2:20PM - none - 4 hr 42 min
-Nayan Shah (2BHK, within 3 months) - 2:22PM - none - 4 hr 39 min
-Bakula Pandya (1BHK, within 3 months) - 3:43PM - none - 3 hr 19 min
-Alisha (1BHK, within 3 months) - 6:42PM - none - 20 min
-Sunday cover is uneven. Dated notes on the last nine Sundays, 1 Nov to today: 142, 0, 70, 2, 0, 79, 66, 15, 0. Sunday is also the biggest spend day (Rs 900+ on each of the last two).
+Precision: good on the latest time, weaker on the earliest. The sheet had no notes on Sunday's leads at 7:02PM Sunday. All were in by 1:32PM today, the first edit snapshot after the weekend. Each lag is a maximum.
+Name - Arrived in Meta - First note - Lag - Result
+Jui Vaat (Studio, within 3 months) - Sun 12:21AM - by Mon 1:32PM - under 37 hr 11 min - no answer
+Aashish Vora (2BHK, 3-6 months) - Sun 8:03AM - same - under 29 hr 29 min - coming next week
+kanti (1BHK, within 3 months) - Sun 10:31AM - same - under 27 hr 1 min - out of service twice
+Dhaval Savla (1BHK, 3-6 months) - Sun 11:29AM - same - under 26 hr 4 min - voicemail twice
+Deepa Badiyani (1BHK, within 3 months) - Sun 11:54AM - same - under 25 hr 38 min - after 14 January
+Ajay Barbhaya (2BHK, within 3 months) - Sun 2:15PM - same - under 23 hr 18 min - switched off
+Jagannathreddy Reddy (2BHK, within 3 months) - Sun 2:20PM - same - under 23 hr 13 min - says it was a mistake
+Nayan Shah (2BHK, within 3 months) - Sun 2:22PM - same - under 23 hr 10 min - coming next week
+Bakula Pandya (1BHK, within 3 months) - Sun 3:43PM - same - under 21 hr 49 min - wants a 2BHK
+Alisha (1BHK, within 3 months) - Sun 6:42PM - same - under 18 hr 50 min - cut the call
+Tushar Shinde (2BHK, exploring) - Sun 9:32PM - same - under 16 hr - Rs 1.20 cr, out of budget
+Jui Vaat, second form (1BHK, exploring) - Mon 5:00AM - between 1:32PM and 3:45PM - 8.5 to 10.75 hr - no answer
+None of Sunday's daytime leads had a note before Sunday evening. Four "within 3 months" leads (Jui, kanti, Ajay, Alisha) have still not been spoken to.
+Calls today: 137 dated notes. About 120 no answer, 17 with some response. The undated first notes above are extra.
 
 LEAD QUALITY (sales hat)
-Too early to judge today's leads because nobody has recorded a conversation. By form answer: 8 within 3 months, 2 in 3-6 months. Three are repeat enquirers (Ajay, Deepa, Jagannathreddy).
+Best live names:
+- Aashish Vora 9819275007 (Mulund East): 2BHK, Rs 1.50 cr, coming next week.
+- Nayan Shah 9987689576 (Bhayandar East): 2BHK, Rs 1.50 cr, coming next week.
+- Balkrishan Kale 9850045444 (Thane): 2BHK, coming after 2 days (about 30 Dec). His form says Rs 1.5-1.75 cr, within 3 months.
+- Bakula Pandya 7977148623 (Mulund West): came through the 1BHK ad under Rs 1 cr, but told the team 2BHK. Get the budget.
+- Manish 9833072889 (Mulund): reached today, 2BHK. His form says Rs 1.5-1.75 cr, within 3 months.
+- Chaitali Bhosale 8104200983 (Mulund West): 1BHK, Rs 85 lakh with parking, coming Saturday or Sunday. Check the price fits before she travels.
+- Nilesh Rajpure 9619312455 (Vikhroli): 1BHK, call after new year.
+Weak: Dhanraj (1BHK, Rs 65 lakh), Jayshree Thakkar (1RK, Rs 65 lakh).
 
-In budget, stated, no new note since the date shown (unchanged):
-- Shelton Gracias 7039150179: 2BHK, Rs 1.20 cr. Row dated 16 Dec.
-- Bharat Zambare 9653328977: 2BHK, Rs 1.30 cr with parking. 17 Dec.
-- Ravindra Mane 9870439594: 2BHK, Rs 1.40 cr with parking. 4 Dec.
-- Dhupesh Jain 8879371555: 2BHK, Rs 1.20 cr with parking. 5 Dec.
-- Siddhesh More 9619102943: 2BHK, Rs 1.20 cr final. 21 Dec.
-- Tushar Bhamre 8108105235: 2BHK, Rs 1.20 cr. 23 Dec.
+The six 2BHK names, re-read after Vishal:
+- Rs 1.40 cr with parking: Ravindra Mane 9870439594. Rs 1.30 cr with parking: Bharat Zambare 9653328977. Worth one call each.
+- Rs 1.20 cr: Shelton Gracias, Dhupesh Jain, Siddhesh More, Tushar Bhamre. The team marked Tushar Shinde "out of budget" at this same figure today. I should not have kept calling these in budget. Hold them until you confirm the price.
+
+2BHK visits this month: 4. Two are lost (Aakash Somaiya on layout; Vishal on layout, construction and price). Hitesh Pandya and Reenu Danani have given no verdict yet.
 
 Cost per verified visit:
-- Rolling 30 days (28 Nov to 27 Dec, today partial): Rs 20,686, 107 leads. CPL Rs 193.
-- Visits whose phone is in the CRM: 7 (Aakash Somaiya, Hitesh Pandya, Roshani Singh, Heena Sota, Pawan Jha, Reenu Danani, Vishal Kadam) = Rs 2,955 per visit.
-- Plus Babita Sharma (28 Nov, marked FB call): 8 visits = Rs 2,586. Visit rate 8 of 107 = 7.5%, above the 4.5% baseline.
-- December to date: Rs 18,507, 96 leads, 7 phone-verified visits = Rs 2,644.
-- Last 7 days (21-27 Dec): Rs 4,687, 38 leads, 3 visits = Rs 1,562.
-- By campaign, 30 days: 1BHK 4 visits (Rs 1,665 each), 2BHK 2 (Rs 3,323 each), Studio 1 (Rs 7,380). Small counts, direction only.
+- Rolling 30 days (29 Nov to 28 Dec, today partial): Rs 20,990, 108 leads. CPL Rs 194.
+- Visits whose phone is in the CRM: 7 (Aakash Somaiya, Hitesh Pandya, Roshani Singh, Heena Sota, Pawan Jha, Reenu Danani, Vishal Kadam) = Rs 2,999 per visit. Visit rate 7 of 108 = 6.5%, above the 4.5% baseline.
+- Babita Sharma's FB-call visit (28 Nov) has now left the 30-day window, so there is only one figure today.
+- December to date: Rs 19,226, 98 leads, 7 visits = Rs 2,747.
+- Last 7 days (22-28 Dec): Rs 4,634, 33 leads, 3 visits = Rs 1,545.
+- By campaign, 30 days: 1BHK 4 visits (Rs 1,692 each), 2BHK 2 (Rs 3,368 each), Studio 1 (Rs 7,490). Small counts, direction only.
 - Visits can be entered days late, so recent counts are a lower bound.
 
 DATA INTEGRITY CROSS-CHECK
-- Meta vs CRM: 10 and 10 today, 3 and 3 Saturday.
-- Match rate, CRM leads since 1 Nov: 191 of 200. Seven of the nine misses are today's new leads. The other three of today's ten match only on old rows.
-- Older CRM leads since 1 Oct with no sheet match: 4, unchanged. Rikin Gandhi 9867932469, Milind Jadhav 9867798610, Latasha Parab 9769562409, and Vijay Gopalani (sheet 8097193237, CRM 8097193437).
+- Meta vs CRM: 1 and 1 today, 11 and 11 Sunday.
+- Match rate by phone, CRM leads since 1 Nov: 200 of 202. All of Sunday's leads are now in the sheet.
+- CRM leads since 1 Oct with no sheet match: 4, unchanged. Rikin Gandhi 9867932469, Milind Jadhav 9867798610, Latasha Parab 9769562409, and Vijay Gopalani (sheet 8097193237, CRM 8097193437).
 - Sheet rows since 1 Oct not in the CRM: 3, unchanged. Vijay Gopalani (the typo), Hetal Satra 9920291800, Narendra Thakkar 9892789368.
-- Facebook visit rows in the 30-day window: 8. Seven match by phone, one is the FB call. None unexplained.
+- Facebook visit rows in the 30-day window: 7. All match the CRM.
+- Priyanka is our CRM lead (21 Dec), but her broker visit is not in the visit tab. I have not counted it.
 - Still wrong: row 137 Shivdas Shedge 9820900416 (CRM 9820900146); row 145 "Heena thakkar" (CRM: Heena Sota); rows 146-147 say "budget not disclose" though the budget is known.
 - 3 campaigns, 4 CRM tabs, no gap.
 
 DIAGNOSTIC STEPS
-1. Sales, tonight: call the list at the top. If tonight is not possible, call all ten first thing Monday, before any redials.
-2. Sales, Monday: confirm Roshani Singh 7666727250 for Tuesday 29 Dec with family. Ask Priyanka whether she came, and if not, fix a new time.
-3. Sales, Monday: post-visit calls to Vishal Kadam 9820941665 and Reenu Danani 9987406811. Layout, carpet area, objection, all-in cost sheet.
-4. Keval: put one named person on Sunday calls. Three of the last nine Sundays had no notes at all.
-5. Agency: no budget change. If Sunday calls cannot be covered, moving some Sunday spend to weekdays is worth testing. Keep "36 Seconds" running and get the second hook ready.
+1. Keval: confirm the all-in 2BHK price and carpet area. The team needs both on the first call, so buyers under the price are not brought to site.
+2. Sales, first thing tomorrow: call Roshani Singh 7666727250 and fix a time for the family visit that day (29 Dec). She has already come twice, 1BHK, Rs 1.10 cr.
+3. Sales, tomorrow: fix a day and time for Aashish, Nayan and Balkrishan. "Next week" without a slot is how Priyanka and Vaibhav Trivedi slipped.
+4. Sales, tomorrow: call Reenu Danani. Her budget (Rs 1.41 cr) is almost the same as Vishal's and she wants 650+ sqft, so ask about layout and price directly. Then retry Jui, kanti, Ajay and Alisha in the evening.
+5. Agency: no budget change. Replace the "connectivity" hook with a new one in the style of "36 Seconds". Once you confirm the 2BHK price, put a starting price in the ad.
 
 ANYTHING ELSE
-The team keeps an "FB Call" tab for people who phone directly from the ad. My daily fetch does not read it, so I checked it by hand. Three recent callers there have gone quiet:
-- Purvi Thakkar 7977710780 (Mulund): 2BHK, Rs 1.50 cr, "coming Saturday" in mid-November. Last try 6 Dec.
-- Giri 9602212134 (Mulund): 1BHK, "coming next week" on 23 Nov. Last try 9 Dec.
-- Jwala Singh 9222220083 (Thane): 2BHK. Last try 9 Dec.
-Add them to Monday's list.
-Still waiting on you, Keval: the 1BHK price band, the all-in 2BHK price, the 2BHK carpet area, the Kapil floor rate, whether broker visits count as ours, and the merge of the dashboard fix.
-Housekeeping: this report is filed under 2026-12-27 (the run date), as in every earlier run. CLAUDE.md does not exist; the spec is CLAUDE-crossref-routine.md.
+Broker overlap: Priyanka is the third December lead noted as already visited with a broker, after Suresh Jain and Jinal Chheda. Decide who owns a lead that came through our form first, because that affects both commission and our cost per visit.
+66 of the 136 rows called today are leads from before November, averaging 29 notes each. Moving part of that time to the live names above would cost nothing.
+Still waiting on you, Keval: the 1BHK price band, the all-in 2BHK price, the 2BHK carpet area, the Kapil floor rate, the broker rule, a named person for Sunday calls, and the merge of the dashboard fix.
+Housekeeping: this report is filed under 2026-12-28 (the run date), as in every earlier run. CLAUDE.md does not exist; the spec is CLAUDE-crossref-routine.md.
