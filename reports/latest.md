@@ -69,7 +69,7 @@ Check the price before they travel:
 - Dhruv 9137979893: 2BHK, Rs 1.35 cr, coming next weekend.
 - Ganesh Gadhave 9768638385: 2BHK, Rs 1.30 cr with parking.
 Weak: Kanhaiya Jha (1BHK, Rs 75 lakh).
-Wrong ad for the need: three of the seven people who came through the 1BHK ad since Sunday have told the team they want a 2BHK (Bakula Pandya, kanti, Ganesh).
+Wrong ad for the need: three of the ten people who came through the 1BHK ad since Sunday have told the team they want a 2BHK (Bakula Pandya, kanti, Ganesh).
 
 What December's 7 visitors said:
 - Vishal Kadam: layout, construction and price (Rs 1.40 cr all in)
